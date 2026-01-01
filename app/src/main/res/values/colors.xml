@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ▼▼▼ TAMBAHKAN DUA WARNA YANG HILANG DI SINI ▼▼▼ -->
+    <color name="background_light">#F5F5F5</color> <!-- Warna abu-abu sangat muda -->
+    <color name="coklat">#B89F84</color> <!-- Warna biru standar -->
+    <!-- ▲▲▲ SAMPAI DI SINI ▲▲▲ -->
+
+
+</resources>

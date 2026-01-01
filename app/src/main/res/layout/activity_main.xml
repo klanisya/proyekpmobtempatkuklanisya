@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- TOOLBAR -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/coklat"
+        app:title="Daftar Museum Yogyakarta"
+        app:titleTextColor="@android:color/white" />
+
+    <!-- PROGRESS BAR -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleLarge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:visibility="gone"
+        android:layout_margin="12dp" />
+
+    <!-- 🔥 BUTTON LIHAT TIKET -->
+    <Button
+        android:id="@+id/btnLihatTiket"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lihat Tiket Saya"
+        android:layout_margin="12dp"
+        android:backgroundTint="@color/coklat"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"/>
+
+    <!-- LIST MUSEUM -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        tools:listitem="@layout/item_museum" />
+
+</LinearLayout>
